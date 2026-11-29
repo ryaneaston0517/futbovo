@@ -2,12 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.futbovo.com/</id>
   <title>futbovo</title>
-  <updated>2026-11-28T12:46:03Z</updated>
+  <updated>2026-11-29T03:34:54Z</updated>
   <author>
     <name>futbovo</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://www.futbovo.com/feed.xml" />
   <link rel="alternate" type="text/html" href="https://www.futbovo.com/" />
+  <entry>
+    <id>https://www.futbovo.com/cards/2026-11-28-evening-184255872537065.html</id>
+    <title>Card 2026-11-28 · evening · Danish Superliga, EFL Championship</title>
+    <published>2026-11-29T03:34:54Z</published>
+    <updated>2026-11-29T03:34:54Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.futbovo.com/cards/2026-11-28-evening-184255872537065.html" />
+    <summary>9 pick(s), 2 +EV. Priced 2026-11-29T03:34:46Z.</summary>
+    <content type="html">&lt;h1&gt;Card · 2026-11-28 · evening&lt;/h1&gt;
+&lt;p class="meta"&gt;Danish Superliga, EFL Championship&lt;br&gt;Priced 2026-11-29 03:34Z · published 2026-11-29 03:34Z · run 184255872537065&lt;br&gt;&lt;span class="chip"&gt;data_snapshot_id snapshot-576c468a287f&lt;/span&gt;&lt;span class="chip"&gt;model_version 0.377.1&lt;/span&gt;&lt;span class="chip"&gt;sim_seed 20260601&lt;/span&gt;&lt;/p&gt;
+&lt;p class="meta"&gt;Market is the no-vig probability of the prices judged.&lt;/p&gt;
+&lt;div class="wrap"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Fixture&lt;/th&gt;&lt;th&gt;Kickoff&lt;/th&gt;&lt;th&gt;Pick&lt;/th&gt;&lt;th&gt;Price&lt;/th&gt;&lt;th&gt;Model&lt;/th&gt;&lt;th&gt;Market&lt;/th&gt;&lt;th&gt;Fair&lt;/th&gt;&lt;th&gt;EV&lt;/th&gt;&lt;th&gt;Verdict&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;Swansea City vs Cardiff City&lt;/td&gt;&lt;td&gt;2026-11-29 12:00Z&lt;/td&gt;&lt;td&gt;moneyline · Swansea City&lt;/td&gt;&lt;td&gt;+110 betmgm&lt;/td&gt;&lt;td&gt;63.8%&lt;/td&gt;&lt;td&gt;45.1%&lt;/td&gt;&lt;td&gt;1.57&lt;/td&gt;&lt;td&gt;+34.1%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Swansea City vs Cardiff City&lt;/td&gt;&lt;td&gt;2026-11-29 12:00Z&lt;/td&gt;&lt;td&gt;moneyline · Cardiff City&lt;/td&gt;&lt;td&gt;+210 betmgm&lt;/td&gt;&lt;td&gt;13.4%&lt;/td&gt;&lt;td&gt;30.6%&lt;/td&gt;&lt;td&gt;7.45&lt;/td&gt;&lt;td&gt;-58.4%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Swansea City vs Cardiff City&lt;/td&gt;&lt;td&gt;2026-11-29 12:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+290 betmgm&lt;/td&gt;&lt;td&gt;22.7%&lt;/td&gt;&lt;td&gt;24.3%&lt;/td&gt;&lt;td&gt;4.40&lt;/td&gt;&lt;td&gt;-11.4%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Lyngby Boldklub vs Viborg FF&lt;/td&gt;&lt;td&gt;2026-11-29 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · Lyngby Boldklub&lt;/td&gt;&lt;td&gt;+240 betmgm&lt;/td&gt;&lt;td&gt;26.9%&lt;/td&gt;&lt;td&gt;27.1%&lt;/td&gt;&lt;td&gt;3.71&lt;/td&gt;&lt;td&gt;-8.5%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Lyngby Boldklub vs Viborg FF&lt;/td&gt;&lt;td&gt;2026-11-29 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · Viborg FF&lt;/td&gt;&lt;td&gt;-105 betmgm&lt;/td&gt;&lt;td&gt;46.3%&lt;/td&gt;&lt;td&gt;47.2%&lt;/td&gt;&lt;td&gt;2.16&lt;/td&gt;&lt;td&gt;-9.7%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Lyngby Boldklub vs Viborg FF&lt;/td&gt;&lt;td&gt;2026-11-29 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+260 betmgm&lt;/td&gt;&lt;td&gt;26.8%&lt;/td&gt;&lt;td&gt;25.6%&lt;/td&gt;&lt;td&gt;3.74&lt;/td&gt;&lt;td&gt;-3.6%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Randers FC vs Horsens&lt;/td&gt;&lt;td&gt;2026-11-29 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · Randers FC&lt;/td&gt;&lt;td&gt;+125 betmgm&lt;/td&gt;&lt;td&gt;47.5%&lt;/td&gt;&lt;td&gt;41.3%&lt;/td&gt;&lt;td&gt;2.11&lt;/td&gt;&lt;td&gt;+6.8%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Randers FC vs Horsens&lt;/td&gt;&lt;td&gt;2026-11-29 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · Horsens&lt;/td&gt;&lt;td&gt;+190 betmgm&lt;/td&gt;&lt;td&gt;25.9%&lt;/td&gt;&lt;td&gt;32.1%&lt;/td&gt;&lt;td&gt;3.86&lt;/td&gt;&lt;td&gt;-24.9%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Randers FC vs Horsens&lt;/td&gt;&lt;td&gt;2026-11-29 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+250 betmgm&lt;/td&gt;&lt;td&gt;26.6%&lt;/td&gt;&lt;td&gt;26.6%&lt;/td&gt;&lt;td&gt;3.76&lt;/td&gt;&lt;td&gt;-6.9%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;footer&gt;Gamble responsibly · 18+&lt;/footer&gt;</content>
+  </entry>
   <entry>
     <id>https://www.futbovo.com/cards/2026-11-28-day-76692406992471.html</id>
     <title>Card 2026-11-28 · day · Danish Superliga, EFL Championship, Scottish Premiership</title>
