@@ -2,12 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.futbovo.com/</id>
   <title>futbovo</title>
-  <updated>2026-12-01T12:46:36Z</updated>
+  <updated>2026-12-02T18:02:24Z</updated>
   <author>
     <name>futbovo</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://www.futbovo.com/feed.xml" />
   <link rel="alternate" type="text/html" href="https://www.futbovo.com/" />
+  <entry>
+    <id>https://www.futbovo.com/cards/2026-12-02-day-206582237283502.html</id>
+    <title>Card 2026-12-02 · day · Scottish Premiership</title>
+    <published>2026-12-02T18:02:24Z</published>
+    <updated>2026-12-02T18:02:24Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.futbovo.com/cards/2026-12-02-day-206582237283502.html" />
+    <summary>24 pick(s), 8 +EV. Priced 2026-12-02T18:02:14Z.</summary>
+    <content type="html">&lt;h1&gt;Card · 2026-12-02 · day&lt;/h1&gt;
+&lt;p class="meta"&gt;Scottish Premiership&lt;br&gt;Priced 2026-12-02 18:02Z · published 2026-12-02 18:02Z · run 206582237283502&lt;br&gt;&lt;span class="chip"&gt;data_snapshot_id snapshot-8cf6c110c17f&lt;/span&gt;&lt;span class="chip"&gt;model_version 0.381.8&lt;/span&gt;&lt;span class="chip"&gt;sim_seed 20260601&lt;/span&gt;&lt;/p&gt;
+&lt;p class="meta"&gt;Market is the no-vig probability of the prices judged.&lt;/p&gt;
+&lt;div class="wrap"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Fixture&lt;/th&gt;&lt;th&gt;Kickoff&lt;/th&gt;&lt;th&gt;Pick&lt;/th&gt;&lt;th&gt;Price&lt;/th&gt;&lt;th&gt;Model&lt;/th&gt;&lt;th&gt;Market&lt;/th&gt;&lt;th&gt;Fair&lt;/th&gt;&lt;th&gt;EV&lt;/th&gt;&lt;th&gt;Verdict&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;St. Johnstone vs St. Mirren&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+260 betmgm&lt;/td&gt;&lt;td&gt;25.3%&lt;/td&gt;&lt;td&gt;25.9%&lt;/td&gt;&lt;td&gt;3.95&lt;/td&gt;&lt;td&gt;-8.8%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;St. Johnstone vs St. Mirren&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · St. Mirren&lt;/td&gt;&lt;td&gt;+270 betmgm&lt;/td&gt;&lt;td&gt;27.0%&lt;/td&gt;&lt;td&gt;25.2%&lt;/td&gt;&lt;td&gt;3.70&lt;/td&gt;&lt;td&gt;+0.1%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;St. Johnstone vs St. Mirren&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · St. Johnstone&lt;/td&gt;&lt;td&gt;-110 betmgm&lt;/td&gt;&lt;td&gt;47.6%&lt;/td&gt;&lt;td&gt;48.9%&lt;/td&gt;&lt;td&gt;2.10&lt;/td&gt;&lt;td&gt;-9.0%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Rangers vs Dundee United&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Dundee United&lt;/td&gt;&lt;td&gt;+750 betmgm&lt;/td&gt;&lt;td&gt;8.4%&lt;/td&gt;&lt;td&gt;11.1%&lt;/td&gt;&lt;td&gt;11.93&lt;/td&gt;&lt;td&gt;-28.8%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Rangers vs Dundee United&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+550 betmgm&lt;/td&gt;&lt;td&gt;17.6%&lt;/td&gt;&lt;td&gt;14.5%&lt;/td&gt;&lt;td&gt;5.67&lt;/td&gt;&lt;td&gt;+14.7%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Rangers vs Dundee United&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Rangers&lt;/td&gt;&lt;td&gt;-370 betmgm&lt;/td&gt;&lt;td&gt;74.0%&lt;/td&gt;&lt;td&gt;74.4%&lt;/td&gt;&lt;td&gt;1.35&lt;/td&gt;&lt;td&gt;-6.0%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Kilmarnock vs Hibernian&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+250 betmgm&lt;/td&gt;&lt;td&gt;26.1%&lt;/td&gt;&lt;td&gt;26.5%&lt;/td&gt;&lt;td&gt;3.83&lt;/td&gt;&lt;td&gt;-8.7%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Kilmarnock vs Hibernian&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Hibernian&lt;/td&gt;&lt;td&gt;+125 betmgm&lt;/td&gt;&lt;td&gt;36.6%&lt;/td&gt;&lt;td&gt;41.3%&lt;/td&gt;&lt;td&gt;2.73&lt;/td&gt;&lt;td&gt;-17.7%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Kilmarnock vs Hibernian&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Kilmarnock&lt;/td&gt;&lt;td&gt;+188 betmgm&lt;/td&gt;&lt;td&gt;37.3%&lt;/td&gt;&lt;td&gt;32.2%&lt;/td&gt;&lt;td&gt;2.68&lt;/td&gt;&lt;td&gt;+7.5%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hearts vs Aberdeen&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Hearts&lt;/td&gt;&lt;td&gt;-208 betmgm&lt;/td&gt;&lt;td&gt;71.8%&lt;/td&gt;&lt;td&gt;62.3%&lt;/td&gt;&lt;td&gt;1.39&lt;/td&gt;&lt;td&gt;+6.2%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hearts vs Aberdeen&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Aberdeen&lt;/td&gt;&lt;td&gt;+425 betmgm&lt;/td&gt;&lt;td&gt;9.6%&lt;/td&gt;&lt;td&gt;17.6%&lt;/td&gt;&lt;td&gt;10.36&lt;/td&gt;&lt;td&gt;-49.3%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hearts vs Aberdeen&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+360 betmgm&lt;/td&gt;&lt;td&gt;18.6%&lt;/td&gt;&lt;td&gt;20.1%&lt;/td&gt;&lt;td&gt;5.38&lt;/td&gt;&lt;td&gt;-14.5%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Falkirk vs Motherwell&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+240 betmgm&lt;/td&gt;&lt;td&gt;25.2%&lt;/td&gt;&lt;td&gt;27.4%&lt;/td&gt;&lt;td&gt;3.96&lt;/td&gt;&lt;td&gt;-14.2%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Falkirk vs Motherwell&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Motherwell&lt;/td&gt;&lt;td&gt;+170 betmgm&lt;/td&gt;&lt;td&gt;26.5%&lt;/td&gt;&lt;td&gt;34.5%&lt;/td&gt;&lt;td&gt;3.78&lt;/td&gt;&lt;td&gt;-28.6%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Falkirk vs Motherwell&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Falkirk&lt;/td&gt;&lt;td&gt;+145 betmgm&lt;/td&gt;&lt;td&gt;48.3%&lt;/td&gt;&lt;td&gt;38.1%&lt;/td&gt;&lt;td&gt;2.07&lt;/td&gt;&lt;td&gt;+18.4%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Dundee vs Celtic&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Dundee&lt;/td&gt;&lt;td&gt;+600 betmgm&lt;/td&gt;&lt;td&gt;12.8%&lt;/td&gt;&lt;td&gt;13.1%&lt;/td&gt;&lt;td&gt;7.79&lt;/td&gt;&lt;td&gt;-10.1%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Dundee vs Celtic&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+380 betmgm&lt;/td&gt;&lt;td&gt;20.6%&lt;/td&gt;&lt;td&gt;19.2%&lt;/td&gt;&lt;td&gt;4.85&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Dundee vs Celtic&lt;/td&gt;&lt;td&gt;2026-12-02 19:45Z&lt;/td&gt;&lt;td&gt;moneyline · Celtic&lt;/td&gt;&lt;td&gt;-278 betmgm&lt;/td&gt;&lt;td&gt;66.6%&lt;/td&gt;&lt;td&gt;67.7%&lt;/td&gt;&lt;td&gt;1.50&lt;/td&gt;&lt;td&gt;-9.5%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Celtic vs St. Johnstone&lt;/td&gt;&lt;td&gt;2026-12-05 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · St. Johnstone&lt;/td&gt;&lt;td&gt;+1050 betmgm&lt;/td&gt;&lt;td&gt;3.3%&lt;/td&gt;&lt;td&gt;8.2%&lt;/td&gt;&lt;td&gt;30.54&lt;/td&gt;&lt;td&gt;-62.3%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Celtic vs St. Johnstone&lt;/td&gt;&lt;td&gt;2026-12-05 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+625 betmgm&lt;/td&gt;&lt;td&gt;12.3%&lt;/td&gt;&lt;td&gt;12.9%&lt;/td&gt;&lt;td&gt;8.15&lt;/td&gt;&lt;td&gt;-11.1%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Celtic vs St. Johnstone&lt;/td&gt;&lt;td&gt;2026-12-05 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Celtic&lt;/td&gt;&lt;td&gt;-526 betmgm&lt;/td&gt;&lt;td&gt;84.5%&lt;/td&gt;&lt;td&gt;78.9%&lt;/td&gt;&lt;td&gt;1.18&lt;/td&gt;&lt;td&gt;+0.5%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hibernian vs Rangers&lt;/td&gt;&lt;td&gt;2026-12-07 20:00Z&lt;/td&gt;&lt;td&gt;moneyline · Hibernian&lt;/td&gt;&lt;td&gt;+380 betmgm&lt;/td&gt;&lt;td&gt;21.3%&lt;/td&gt;&lt;td&gt;19.2%&lt;/td&gt;&lt;td&gt;4.70&lt;/td&gt;&lt;td&gt;+2.0%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hibernian vs Rangers&lt;/td&gt;&lt;td&gt;2026-12-07 20:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+320 betmgm&lt;/td&gt;&lt;td&gt;24.0%&lt;/td&gt;&lt;td&gt;22.0%&lt;/td&gt;&lt;td&gt;4.16&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hibernian vs Rangers&lt;/td&gt;&lt;td&gt;2026-12-07 20:00Z&lt;/td&gt;&lt;td&gt;moneyline · Rangers&lt;/td&gt;&lt;td&gt;-175 betmgm&lt;/td&gt;&lt;td&gt;54.7%&lt;/td&gt;&lt;td&gt;58.8%&lt;/td&gt;&lt;td&gt;1.83&lt;/td&gt;&lt;td&gt;-14.1%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;footer&gt;Gamble responsibly · 18+&lt;/footer&gt;</content>
+  </entry>
   <entry>
     <id>https://www.futbovo.com/cards/2026-12-01-day-204196569853893.html</id>
     <title>Card 2026-12-01 · day · Danish Superliga, Scottish Premiership</title>
