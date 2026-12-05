@@ -2,12 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.futbovo.com/</id>
   <title>futbovo</title>
-  <updated>2026-12-04T11:44:16Z</updated>
+  <updated>2026-12-05T03:47:33Z</updated>
   <author>
     <name>futbovo</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://www.futbovo.com/feed.xml" />
   <link rel="alternate" type="text/html" href="https://www.futbovo.com/" />
+  <entry>
+    <id>https://www.futbovo.com/cards/2026-12-04-evening-67402187485101.html</id>
+    <title>Card 2026-12-04 · evening · EFL Championship</title>
+    <published>2026-12-05T03:47:33Z</published>
+    <updated>2026-12-05T03:47:33Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.futbovo.com/cards/2026-12-04-evening-67402187485101.html" />
+    <summary>9 pick(s), 2 +EV. Priced 2026-12-05T03:47:25Z.</summary>
+    <content type="html">&lt;h1&gt;Card · 2026-12-04 · evening&lt;/h1&gt;
+&lt;p class="meta"&gt;EFL Championship&lt;br&gt;Priced 2026-12-05 03:47Z · published 2026-12-05 03:47Z · run 67402187485101&lt;br&gt;&lt;span class="chip"&gt;data_snapshot_id snapshot-8cfbd1c7bf20&lt;/span&gt;&lt;span class="chip"&gt;model_version 0.386.4&lt;/span&gt;&lt;span class="chip"&gt;sim_seed 20260601&lt;/span&gt;&lt;/p&gt;
+&lt;p class="meta"&gt;Market is the no-vig probability of the prices judged.&lt;/p&gt;
+&lt;div class="wrap"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Fixture&lt;/th&gt;&lt;th&gt;Kickoff&lt;/th&gt;&lt;th&gt;Pick&lt;/th&gt;&lt;th&gt;Price&lt;/th&gt;&lt;th&gt;Model&lt;/th&gt;&lt;th&gt;Market&lt;/th&gt;&lt;th&gt;Fair&lt;/th&gt;&lt;th&gt;EV&lt;/th&gt;&lt;th&gt;Verdict&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;Middlesbrough vs Derby County&lt;/td&gt;&lt;td&gt;2026-12-05 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+525 betmgm&lt;/td&gt;&lt;td&gt;20.0%&lt;/td&gt;&lt;td&gt;15.3%&lt;/td&gt;&lt;td&gt;5.00&lt;/td&gt;&lt;td&gt;+24.9%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Middlesbrough vs Derby County&lt;/td&gt;&lt;td&gt;2026-12-05 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Middlesbrough&lt;/td&gt;&lt;td&gt;-370 betmgm&lt;/td&gt;&lt;td&gt;70.9%&lt;/td&gt;&lt;td&gt;75.2%&lt;/td&gt;&lt;td&gt;1.41&lt;/td&gt;&lt;td&gt;-10.0%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Middlesbrough vs Derby County&lt;/td&gt;&lt;td&gt;2026-12-05 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Derby County&lt;/td&gt;&lt;td&gt;+900 betmgm&lt;/td&gt;&lt;td&gt;9.2%&lt;/td&gt;&lt;td&gt;9.5%&lt;/td&gt;&lt;td&gt;10.93&lt;/td&gt;&lt;td&gt;-8.5%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Bristol City vs Swansea City&lt;/td&gt;&lt;td&gt;2026-12-05 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+240 betmgm&lt;/td&gt;&lt;td&gt;27.8%&lt;/td&gt;&lt;td&gt;27.8%&lt;/td&gt;&lt;td&gt;3.60&lt;/td&gt;&lt;td&gt;-5.6%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Bristol City vs Swansea City&lt;/td&gt;&lt;td&gt;2026-12-05 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Bristol City&lt;/td&gt;&lt;td&gt;+170 betmgm&lt;/td&gt;&lt;td&gt;36.4%&lt;/td&gt;&lt;td&gt;35.1%&lt;/td&gt;&lt;td&gt;2.75&lt;/td&gt;&lt;td&gt;-1.8%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Bristol City vs Swansea City&lt;/td&gt;&lt;td&gt;2026-12-05 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Swansea City&lt;/td&gt;&lt;td&gt;+155 betmgm&lt;/td&gt;&lt;td&gt;35.9%&lt;/td&gt;&lt;td&gt;37.1%&lt;/td&gt;&lt;td&gt;2.79&lt;/td&gt;&lt;td&gt;-8.6%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Bolton Wanderers vs Blackburn Rovers&lt;/td&gt;&lt;td&gt;2026-12-05 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Bolton Wanderers&lt;/td&gt;&lt;td&gt;+130 betmgm&lt;/td&gt;&lt;td&gt;26.2%&lt;/td&gt;&lt;td&gt;41.2%&lt;/td&gt;&lt;td&gt;3.82&lt;/td&gt;&lt;td&gt;-39.8%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Bolton Wanderers vs Blackburn Rovers&lt;/td&gt;&lt;td&gt;2026-12-05 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+270 betmgm&lt;/td&gt;&lt;td&gt;27.0%&lt;/td&gt;&lt;td&gt;25.6%&lt;/td&gt;&lt;td&gt;3.71&lt;/td&gt;&lt;td&gt;-0.2%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Bolton Wanderers vs Blackburn Rovers&lt;/td&gt;&lt;td&gt;2026-12-05 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Blackburn Rovers&lt;/td&gt;&lt;td&gt;+185 betmgm&lt;/td&gt;&lt;td&gt;46.9%&lt;/td&gt;&lt;td&gt;33.2%&lt;/td&gt;&lt;td&gt;2.13&lt;/td&gt;&lt;td&gt;+33.5%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;footer&gt;Gamble responsibly · 18+&lt;/footer&gt;</content>
+  </entry>
   <entry>
     <id>https://www.futbovo.com/cards/2026-12-04-day-34205043151034.html</id>
     <title>Card 2026-12-04 · day · Danish Superliga, EFL Championship, Scottish Premiership</title>
