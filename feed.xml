@@ -2,12 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.futbovo.com/</id>
   <title>futbovo</title>
-  <updated>2026-12-06T03:52:18Z</updated>
+  <updated>2026-12-06T13:48:48Z</updated>
   <author>
     <name>futbovo</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://www.futbovo.com/feed.xml" />
   <link rel="alternate" type="text/html" href="https://www.futbovo.com/" />
+  <entry>
+    <id>https://www.futbovo.com/cards/2026-12-06-day-242400367137526.html</id>
+    <title>Card 2026-12-06 · day · Danish Superliga, Scottish Premiership</title>
+    <published>2026-12-06T13:48:48Z</published>
+    <updated>2026-12-06T13:48:48Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.futbovo.com/cards/2026-12-06-day-242400367137526.html" />
+    <summary>24 pick(s), 5 +EV. Priced 2026-12-06T13:48:35Z.</summary>
+    <content type="html">&lt;h1&gt;Card · 2026-12-06 · day&lt;/h1&gt;
+&lt;p class="meta"&gt;Danish Superliga, Scottish Premiership&lt;br&gt;Priced 2026-12-06 13:48Z · published 2026-12-06 13:48Z · run 242400367137526&lt;br&gt;&lt;span class="chip"&gt;data_snapshot_id snapshot-1e25a33fb551&lt;/span&gt;&lt;span class="chip"&gt;model_version 0.386.11&lt;/span&gt;&lt;span class="chip"&gt;sim_seed 20260601&lt;/span&gt;&lt;/p&gt;
+&lt;p class="meta"&gt;Market is the no-vig probability of the prices judged.&lt;/p&gt;
+&lt;div class="wrap"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Fixture&lt;/th&gt;&lt;th&gt;Kickoff&lt;/th&gt;&lt;th&gt;Pick&lt;/th&gt;&lt;th&gt;Price&lt;/th&gt;&lt;th&gt;Model&lt;/th&gt;&lt;th&gt;Market&lt;/th&gt;&lt;th&gt;Fair&lt;/th&gt;&lt;th&gt;EV&lt;/th&gt;&lt;th&gt;Verdict&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;Brøndby IF vs Odense BK&lt;/td&gt;&lt;td&gt;2026-12-06 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Brøndby IF&lt;/td&gt;&lt;td&gt;-120 betmgm&lt;/td&gt;&lt;td&gt;50.4%&lt;/td&gt;&lt;td&gt;50.8%&lt;/td&gt;&lt;td&gt;1.98&lt;/td&gt;&lt;td&gt;-7.8%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Brøndby IF vs Odense BK&lt;/td&gt;&lt;td&gt;2026-12-06 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Odense BK&lt;/td&gt;&lt;td&gt;+300 betmgm&lt;/td&gt;&lt;td&gt;23.5%&lt;/td&gt;&lt;td&gt;23.3%&lt;/td&gt;&lt;td&gt;4.25&lt;/td&gt;&lt;td&gt;-6.0%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Brøndby IF vs Odense BK&lt;/td&gt;&lt;td&gt;2026-12-06 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+260 betmgm&lt;/td&gt;&lt;td&gt;26.1%&lt;/td&gt;&lt;td&gt;25.9%&lt;/td&gt;&lt;td&gt;3.83&lt;/td&gt;&lt;td&gt;-6.0%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Horsens vs FC København&lt;/td&gt;&lt;td&gt;2026-12-06 17:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+280 betmgm&lt;/td&gt;&lt;td&gt;25.4%&lt;/td&gt;&lt;td&gt;24.5%&lt;/td&gt;&lt;td&gt;3.93&lt;/td&gt;&lt;td&gt;-3.4%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Horsens vs FC København&lt;/td&gt;&lt;td&gt;2026-12-06 17:00Z&lt;/td&gt;&lt;td&gt;moneyline · Horsens&lt;/td&gt;&lt;td&gt;+475 betmgm&lt;/td&gt;&lt;td&gt;20.9%&lt;/td&gt;&lt;td&gt;16.2%&lt;/td&gt;&lt;td&gt;4.78&lt;/td&gt;&lt;td&gt;+20.2%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Horsens vs FC København&lt;/td&gt;&lt;td&gt;2026-12-06 17:00Z&lt;/td&gt;&lt;td&gt;moneyline · FC København&lt;/td&gt;&lt;td&gt;-175 betmgm&lt;/td&gt;&lt;td&gt;53.7%&lt;/td&gt;&lt;td&gt;59.3%&lt;/td&gt;&lt;td&gt;1.86&lt;/td&gt;&lt;td&gt;-15.8%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Viborg FF vs Sønderjyske Fodbold&lt;/td&gt;&lt;td&gt;2026-12-07 18:00Z&lt;/td&gt;&lt;td&gt;moneyline · Viborg FF&lt;/td&gt;&lt;td&gt;-222 betmgm&lt;/td&gt;&lt;td&gt;58.5%&lt;/td&gt;&lt;td&gt;64.2%&lt;/td&gt;&lt;td&gt;1.71&lt;/td&gt;&lt;td&gt;-15.1%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Viborg FF vs Sønderjyske Fodbold&lt;/td&gt;&lt;td&gt;2026-12-07 18:00Z&lt;/td&gt;&lt;td&gt;moneyline · Sønderjyske Fodbold&lt;/td&gt;&lt;td&gt;+500 betmgm&lt;/td&gt;&lt;td&gt;17.3%&lt;/td&gt;&lt;td&gt;15.5%&lt;/td&gt;&lt;td&gt;5.78&lt;/td&gt;&lt;td&gt;+3.7%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Viborg FF vs Sønderjyske Fodbold&lt;/td&gt;&lt;td&gt;2026-12-07 18:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+360 betmgm&lt;/td&gt;&lt;td&gt;24.2%&lt;/td&gt;&lt;td&gt;20.3%&lt;/td&gt;&lt;td&gt;4.13&lt;/td&gt;&lt;td&gt;+11.2%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hibernian vs Rangers&lt;/td&gt;&lt;td&gt;2026-12-07 20:00Z&lt;/td&gt;&lt;td&gt;moneyline · Hibernian&lt;/td&gt;&lt;td&gt;+350 betmgm&lt;/td&gt;&lt;td&gt;22.0%&lt;/td&gt;&lt;td&gt;20.8%&lt;/td&gt;&lt;td&gt;4.55&lt;/td&gt;&lt;td&gt;-1.2%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hibernian vs Rangers&lt;/td&gt;&lt;td&gt;2026-12-07 20:00Z&lt;/td&gt;&lt;td&gt;moneyline · Rangers&lt;/td&gt;&lt;td&gt;-149 betmgm&lt;/td&gt;&lt;td&gt;53.8%&lt;/td&gt;&lt;td&gt;55.9%&lt;/td&gt;&lt;td&gt;1.86&lt;/td&gt;&lt;td&gt;-10.1%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hibernian vs Rangers&lt;/td&gt;&lt;td&gt;2026-12-07 20:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+300 betmgm&lt;/td&gt;&lt;td&gt;24.2%&lt;/td&gt;&lt;td&gt;23.4%&lt;/td&gt;&lt;td&gt;4.13&lt;/td&gt;&lt;td&gt;-3.1%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Kilmarnock vs Dundee&lt;/td&gt;&lt;td&gt;2026-12-12 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Kilmarnock&lt;/td&gt;&lt;td&gt;-108 betmgm&lt;/td&gt;&lt;td&gt;45.2%&lt;/td&gt;&lt;td&gt;48.1%&lt;/td&gt;&lt;td&gt;2.21&lt;/td&gt;&lt;td&gt;-12.8%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Kilmarnock vs Dundee&lt;/td&gt;&lt;td&gt;2026-12-12 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Dundee&lt;/td&gt;&lt;td&gt;+240 betmgm&lt;/td&gt;&lt;td&gt;29.2%&lt;/td&gt;&lt;td&gt;27.2%&lt;/td&gt;&lt;td&gt;3.43&lt;/td&gt;&lt;td&gt;-0.8%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Kilmarnock vs Dundee&lt;/td&gt;&lt;td&gt;2026-12-12 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+275 betmgm&lt;/td&gt;&lt;td&gt;25.6%&lt;/td&gt;&lt;td&gt;24.7%&lt;/td&gt;&lt;td&gt;3.90&lt;/td&gt;&lt;td&gt;-3.9%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Falkirk vs Aberdeen&lt;/td&gt;&lt;td&gt;2026-12-12 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Falkirk&lt;/td&gt;&lt;td&gt;+125 betmgm&lt;/td&gt;&lt;td&gt;58.2%&lt;/td&gt;&lt;td&gt;41.2%&lt;/td&gt;&lt;td&gt;1.72&lt;/td&gt;&lt;td&gt;+30.9%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Falkirk vs Aberdeen&lt;/td&gt;&lt;td&gt;2026-12-12 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+240 betmgm&lt;/td&gt;&lt;td&gt;23.2%&lt;/td&gt;&lt;td&gt;27.3%&lt;/td&gt;&lt;td&gt;4.31&lt;/td&gt;&lt;td&gt;-21.1%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Falkirk vs Aberdeen&lt;/td&gt;&lt;td&gt;2026-12-12 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Aberdeen&lt;/td&gt;&lt;td&gt;+195 betmgm&lt;/td&gt;&lt;td&gt;18.6%&lt;/td&gt;&lt;td&gt;31.5%&lt;/td&gt;&lt;td&gt;5.37&lt;/td&gt;&lt;td&gt;-45.1%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Dundee United vs St. Mirren&lt;/td&gt;&lt;td&gt;2026-12-12 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Dundee United&lt;/td&gt;&lt;td&gt;-145 betmgm&lt;/td&gt;&lt;td&gt;57.0%&lt;/td&gt;&lt;td&gt;55.1%&lt;/td&gt;&lt;td&gt;1.75&lt;/td&gt;&lt;td&gt;-3.6%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Dundee United vs St. Mirren&lt;/td&gt;&lt;td&gt;2026-12-12 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+310 betmgm&lt;/td&gt;&lt;td&gt;23.5%&lt;/td&gt;&lt;td&gt;22.7%&lt;/td&gt;&lt;td&gt;4.26&lt;/td&gt;&lt;td&gt;-3.7%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Dundee United vs St. Mirren&lt;/td&gt;&lt;td&gt;2026-12-12 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · St. Mirren&lt;/td&gt;&lt;td&gt;+320 betmgm&lt;/td&gt;&lt;td&gt;19.5%&lt;/td&gt;&lt;td&gt;22.2%&lt;/td&gt;&lt;td&gt;5.13&lt;/td&gt;&lt;td&gt;-18.2%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hearts vs Motherwell&lt;/td&gt;&lt;td&gt;2026-12-13 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+350 betmgm&lt;/td&gt;&lt;td&gt;21.1%&lt;/td&gt;&lt;td&gt;20.7%&lt;/td&gt;&lt;td&gt;4.74&lt;/td&gt;&lt;td&gt;-5.1%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hearts vs Motherwell&lt;/td&gt;&lt;td&gt;2026-12-13 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Motherwell&lt;/td&gt;&lt;td&gt;+400 betmgm&lt;/td&gt;&lt;td&gt;13.7%&lt;/td&gt;&lt;td&gt;18.7%&lt;/td&gt;&lt;td&gt;7.27&lt;/td&gt;&lt;td&gt;-31.3%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Hearts vs Motherwell&lt;/td&gt;&lt;td&gt;2026-12-13 15:00Z&lt;/td&gt;&lt;td&gt;moneyline · Hearts&lt;/td&gt;&lt;td&gt;-185 betmgm&lt;/td&gt;&lt;td&gt;65.2%&lt;/td&gt;&lt;td&gt;60.6%&lt;/td&gt;&lt;td&gt;1.53&lt;/td&gt;&lt;td&gt;+0.3%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;footer&gt;Gamble responsibly · 18+&lt;/footer&gt;</content>
+  </entry>
   <entry>
     <id>https://www.futbovo.com/cards/2026-12-05-evening-178706006245965.html</id>
     <title>Card 2026-12-05 · evening · Danish Superliga, EFL Championship</title>
