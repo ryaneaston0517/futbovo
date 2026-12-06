@@ -2,12 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.futbovo.com/</id>
   <title>futbovo</title>
-  <updated>2026-12-05T13:55:21Z</updated>
+  <updated>2026-12-06T03:52:18Z</updated>
   <author>
     <name>futbovo</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://www.futbovo.com/feed.xml" />
   <link rel="alternate" type="text/html" href="https://www.futbovo.com/" />
+  <entry>
+    <id>https://www.futbovo.com/cards/2026-12-05-evening-178706006245965.html</id>
+    <title>Card 2026-12-05 · evening · Danish Superliga, EFL Championship</title>
+    <published>2026-12-06T03:52:18Z</published>
+    <updated>2026-12-06T03:52:18Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.futbovo.com/cards/2026-12-05-evening-178706006245965.html" />
+    <summary>9 pick(s), 3 +EV. Priced 2026-12-06T03:52:09Z.</summary>
+    <content type="html">&lt;h1&gt;Card · 2026-12-05 · evening&lt;/h1&gt;
+&lt;p class="meta"&gt;Danish Superliga, EFL Championship&lt;br&gt;Priced 2026-12-06 03:52Z · published 2026-12-06 03:52Z · run 178706006245965&lt;br&gt;&lt;span class="chip"&gt;data_snapshot_id snapshot-b386e30c42b0&lt;/span&gt;&lt;span class="chip"&gt;model_version 0.386.11&lt;/span&gt;&lt;span class="chip"&gt;sim_seed 20260601&lt;/span&gt;&lt;/p&gt;
+&lt;p class="meta"&gt;Market is the no-vig probability of the prices judged.&lt;/p&gt;
+&lt;div class="wrap"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Fixture&lt;/th&gt;&lt;th&gt;Kickoff&lt;/th&gt;&lt;th&gt;Pick&lt;/th&gt;&lt;th&gt;Price&lt;/th&gt;&lt;th&gt;Model&lt;/th&gt;&lt;th&gt;Market&lt;/th&gt;&lt;th&gt;Fair&lt;/th&gt;&lt;th&gt;EV&lt;/th&gt;&lt;th&gt;Verdict&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;Burnley vs Preston North End&lt;/td&gt;&lt;td&gt;2026-12-06 12:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+320 betmgm&lt;/td&gt;&lt;td&gt;18.5%&lt;/td&gt;&lt;td&gt;22.4%&lt;/td&gt;&lt;td&gt;5.40&lt;/td&gt;&lt;td&gt;-22.3%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Burnley vs Preston North End&lt;/td&gt;&lt;td&gt;2026-12-06 12:00Z&lt;/td&gt;&lt;td&gt;moneyline · Burnley&lt;/td&gt;&lt;td&gt;-145 betmgm&lt;/td&gt;&lt;td&gt;74.1%&lt;/td&gt;&lt;td&gt;55.8%&lt;/td&gt;&lt;td&gt;1.35&lt;/td&gt;&lt;td&gt;+25.3%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Burnley vs Preston North End&lt;/td&gt;&lt;td&gt;2026-12-06 12:00Z&lt;/td&gt;&lt;td&gt;moneyline · Preston North End&lt;/td&gt;&lt;td&gt;+333 betmgm&lt;/td&gt;&lt;td&gt;7.4%&lt;/td&gt;&lt;td&gt;21.8%&lt;/td&gt;&lt;td&gt;13.60&lt;/td&gt;&lt;td&gt;-68.2%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Nordsjælland vs Lyngby Boldklub&lt;/td&gt;&lt;td&gt;2026-12-06 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · Lyngby Boldklub&lt;/td&gt;&lt;td&gt;+550 betmgm&lt;/td&gt;&lt;td&gt;10.9%&lt;/td&gt;&lt;td&gt;14.6%&lt;/td&gt;&lt;td&gt;9.15&lt;/td&gt;&lt;td&gt;-29.0%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Nordsjælland vs Lyngby Boldklub&lt;/td&gt;&lt;td&gt;2026-12-06 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · Nordsjælland&lt;/td&gt;&lt;td&gt;-233 betmgm&lt;/td&gt;&lt;td&gt;68.2%&lt;/td&gt;&lt;td&gt;66.4%&lt;/td&gt;&lt;td&gt;1.47&lt;/td&gt;&lt;td&gt;-2.5%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Nordsjælland vs Lyngby Boldklub&lt;/td&gt;&lt;td&gt;2026-12-06 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+400 betmgm&lt;/td&gt;&lt;td&gt;20.9%&lt;/td&gt;&lt;td&gt;19.0%&lt;/td&gt;&lt;td&gt;4.78&lt;/td&gt;&lt;td&gt;+4.6%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;FC Midtjylland vs Silkeborg IF&lt;/td&gt;&lt;td&gt;2026-12-06 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · FC Midtjylland&lt;/td&gt;&lt;td&gt;-323 betmgm&lt;/td&gt;&lt;td&gt;72.9%&lt;/td&gt;&lt;td&gt;72.1%&lt;/td&gt;&lt;td&gt;1.37&lt;/td&gt;&lt;td&gt;-4.5%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;FC Midtjylland vs Silkeborg IF&lt;/td&gt;&lt;td&gt;2026-12-06 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+475 betmgm&lt;/td&gt;&lt;td&gt;18.9%&lt;/td&gt;&lt;td&gt;16.4%&lt;/td&gt;&lt;td&gt;5.28&lt;/td&gt;&lt;td&gt;+8.8%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;FC Midtjylland vs Silkeborg IF&lt;/td&gt;&lt;td&gt;2026-12-06 13:00Z&lt;/td&gt;&lt;td&gt;moneyline · Silkeborg IF&lt;/td&gt;&lt;td&gt;+725 betmgm&lt;/td&gt;&lt;td&gt;8.2%&lt;/td&gt;&lt;td&gt;11.4%&lt;/td&gt;&lt;td&gt;12.18&lt;/td&gt;&lt;td&gt;-32.3%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;footer&gt;Gamble responsibly · 18+&lt;/footer&gt;</content>
+  </entry>
   <entry>
     <id>https://www.futbovo.com/cards/2026-12-05-day-66702032094779.html</id>
     <title>Card 2026-12-05 · day · Danish Superliga, EFL Championship, Scottish Premiership</title>
