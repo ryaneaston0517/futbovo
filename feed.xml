@@ -2,12 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.futbovo.com/</id>
   <title>futbovo</title>
-  <updated>2026-12-12T00:39:46Z</updated>
+  <updated>2026-12-12T03:22:35Z</updated>
   <author>
     <name>futbovo</name>
   </author>
   <link rel="self" type="application/atom+xml" href="https://www.futbovo.com/feed.xml" />
   <link rel="alternate" type="text/html" href="https://www.futbovo.com/" />
+  <entry>
+    <id>https://www.futbovo.com/cards/2026-12-11-evening-90511700250606.html</id>
+    <title>Card 2026-12-11 · evening · EFL Championship</title>
+    <published>2026-12-12T03:22:35Z</published>
+    <updated>2026-12-12T03:22:35Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.futbovo.com/cards/2026-12-11-evening-90511700250606.html" />
+    <summary>9 pick(s), 4 +EV. Priced 2026-12-12T03:22:25Z.</summary>
+    <content type="html">&lt;h1&gt;Card · 2026-12-11 · evening&lt;/h1&gt;
+&lt;p class="meta"&gt;EFL Championship&lt;br&gt;Priced 2026-12-12 03:22Z · published 2026-12-12 03:22Z · run 90511700250606&lt;br&gt;&lt;span class="chip"&gt;data_snapshot_id snapshot-a1ef6c3884fe&lt;/span&gt;&lt;span class="chip"&gt;model_version 0.405.0&lt;/span&gt;&lt;span class="chip"&gt;sim_seed 20260601&lt;/span&gt;&lt;/p&gt;
+&lt;p class="meta"&gt;Market is the no-vig probability of the prices judged.&lt;/p&gt;
+&lt;div class="wrap"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Fixture&lt;/th&gt;&lt;th&gt;Kickoff&lt;/th&gt;&lt;th&gt;Pick&lt;/th&gt;&lt;th&gt;Price&lt;/th&gt;&lt;th&gt;Model&lt;/th&gt;&lt;th&gt;Market&lt;/th&gt;&lt;th&gt;Fair&lt;/th&gt;&lt;th&gt;EV&lt;/th&gt;&lt;th&gt;Verdict&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;Stoke City vs West Bromwich Albion&lt;/td&gt;&lt;td&gt;2026-12-12 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Stoke City&lt;/td&gt;&lt;td&gt;+190 betmgm&lt;/td&gt;&lt;td&gt;39.8%&lt;/td&gt;&lt;td&gt;32.6%&lt;/td&gt;&lt;td&gt;2.51&lt;/td&gt;&lt;td&gt;+15.5%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Stoke City vs West Bromwich Albion&lt;/td&gt;&lt;td&gt;2026-12-12 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+220 betmgm&lt;/td&gt;&lt;td&gt;27.7%&lt;/td&gt;&lt;td&gt;29.6%&lt;/td&gt;&lt;td&gt;3.61&lt;/td&gt;&lt;td&gt;-11.4%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Stoke City vs West Bromwich Albion&lt;/td&gt;&lt;td&gt;2026-12-12 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · West Bromwich Albion&lt;/td&gt;&lt;td&gt;+150 betmgm&lt;/td&gt;&lt;td&gt;32.5%&lt;/td&gt;&lt;td&gt;37.8%&lt;/td&gt;&lt;td&gt;3.08&lt;/td&gt;&lt;td&gt;-18.7%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Queens Park Rangers vs Watford&lt;/td&gt;&lt;td&gt;2026-12-12 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Watford&lt;/td&gt;&lt;td&gt;+475 betmgm&lt;/td&gt;&lt;td&gt;16.9%&lt;/td&gt;&lt;td&gt;16.6%&lt;/td&gt;&lt;td&gt;5.93&lt;/td&gt;&lt;td&gt;-3.0%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Queens Park Rangers vs Watford&lt;/td&gt;&lt;td&gt;2026-12-12 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Queens Park Rangers&lt;/td&gt;&lt;td&gt;-185 betmgm&lt;/td&gt;&lt;td&gt;58.8%&lt;/td&gt;&lt;td&gt;62.1%&lt;/td&gt;&lt;td&gt;1.70&lt;/td&gt;&lt;td&gt;-9.5%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Queens Park Rangers vs Watford&lt;/td&gt;&lt;td&gt;2026-12-12 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+350 betmgm&lt;/td&gt;&lt;td&gt;24.3%&lt;/td&gt;&lt;td&gt;21.3%&lt;/td&gt;&lt;td&gt;4.11&lt;/td&gt;&lt;td&gt;+9.5%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Preston North End vs Middlesbrough&lt;/td&gt;&lt;td&gt;2026-12-12 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Middlesbrough&lt;/td&gt;&lt;td&gt;-208 betmgm&lt;/td&gt;&lt;td&gt;51.3%&lt;/td&gt;&lt;td&gt;63.7%&lt;/td&gt;&lt;td&gt;1.95&lt;/td&gt;&lt;td&gt;-24.0%&lt;/td&gt;&lt;td&gt;&lt;span class="MINUS_EV"&gt;−EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Preston North End vs Middlesbrough&lt;/td&gt;&lt;td&gt;2026-12-12 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Draw&lt;/td&gt;&lt;td&gt;+360 betmgm&lt;/td&gt;&lt;td&gt;26.2%&lt;/td&gt;&lt;td&gt;20.5%&lt;/td&gt;&lt;td&gt;3.82&lt;/td&gt;&lt;td&gt;+20.4%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Preston North End vs Middlesbrough&lt;/td&gt;&lt;td&gt;2026-12-12 12:30Z&lt;/td&gt;&lt;td&gt;moneyline · Preston North End&lt;/td&gt;&lt;td&gt;+500 betmgm&lt;/td&gt;&lt;td&gt;22.5%&lt;/td&gt;&lt;td&gt;15.7%&lt;/td&gt;&lt;td&gt;4.45&lt;/td&gt;&lt;td&gt;+34.9%&lt;/td&gt;&lt;td&gt;&lt;span class="PLUS_EV"&gt;+EV&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;footer&gt;Gamble responsibly · 18+&lt;/footer&gt;</content>
+  </entry>
   <entry>
     <id>https://www.futbovo.com/cards/2026-12-11-day-21149303988640.html</id>
     <title>Card 2026-12-11 · day · EFL Championship, Scottish Premiership</title>
